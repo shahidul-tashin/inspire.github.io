@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #F2EEE3;
+  color: #16241F;
+}
+
+/* Notebook margin rule — a signature device used down the side of
+   long-form sections, echoing ruled exercise paper. */
+.margin-rule {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    #A63D2F 0px,
+    #A63D2F 6px,
+    transparent 6px,
+    transparent 14px
+  );
+  width: 2px;
+}
+
+/* Chalkboard texture for dark sections */
+.chalkboard {
+  background-color: #1F3B2E;
+  background-image:
+    radial-gradient(rgba(244, 241, 230, 0.04) 1px, transparent 1px),
+    radial-gradient(rgba(244, 241, 230, 0.03) 1px, transparent 1px);
+  background-size: 3px 3px, 7px 7px;
+  background-position: 0 0, 2px 3px;
+}
+
+/* Hand-drawn chalk underline under emphasised words in the hero */
+.chalk-underline {
+  position: relative;
+  white-space: nowrap;
+}
+.chalk-underline svg {
+  position: absolute;
+  left: 0;
+  bottom: -0.28em;
+  width: 100%;
+  height: 0.5em;
+  overflow: visible;
+}
+
+/* Mark-sheet / report-card style stat block */
+.mark-card {
+  border: 1px solid rgba(22, 36, 31, 0.15);
+  background: #FBF9F2;
+  box-shadow: 3px 3px 0 rgba(22, 36, 31, 0.08);
+}
+
+.perforated {
+  border-top: 2px dashed rgba(22, 36, 31, 0.25);
+}
+
+/* Focus visibility */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #D4A017;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
